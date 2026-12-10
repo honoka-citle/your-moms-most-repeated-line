@@ -1,0 +1,17 @@
+[![make.fun · u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
+[![rank](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/honoka-citle/your-moms-most-repeated-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
+[![reward](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/honoka-citle/your-moms-most-repeated-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
+
+# Your Mom's Most Repeated Line
+
+Entry for the make.fun bounty "Your Mom's Most Repeated Line" — a TypeScript program that writes the entry line.
+
+Contest page: https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7
+
+## Run
+
+```sh
+MAKEFUN_OUTPUT_DIR=/output node main.ts
+```
+
+This writes the entry text to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
